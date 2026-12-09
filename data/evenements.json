@@ -1,16 +1,16 @@
 {
   "items": [
     {
-      "periode": "Chaque année en novembre",
-      "heure": "08:00-12:00",
+      "periode": "",
+      "heure": "Dès 8h",
       "mois": "",
-      "lieu": "Parakou, Bénin",
-      "date": "2026-12-05",
-      "titre": "Don de sang",
-      "texte": "Chaque année en Décembre, Edunova+ organise une action de don de sang en faveur de la santé et de la solidarité communautaire.\n\nCette mobilisation accompagne une campagne de sensibilisation contribuant à la prévention et à la promotion de comportements favorables à la santé.",
+      "lieu": "Edunova+, Ladjifarani (portail vert en face de BAHAI'S), Parakou",
+      "date": "2026-12-12",
+      "titre": "Spéciale Don de sang #SauveUneVie",
+      "texte": "Ce samedi 12 décembre, dès 8h, Edunova+ organise sa grande journée de don de sang à Parakou. Notre objectif : récolter au moins 100 poches de sang pour les patients qui en ont besoin.\n\nQui peut donner ? Toute personne âgée d'au moins 18 ans, pesant au moins 50 kg et en bonne santé. Viens après avoir mangé.\n\nPour t'inscrire, scanne le QR code de l'affiche. Puis crée ton visuel « J'y serai » avec ta photo et partage-le pour inviter tes proches : https://edunovaplus.org/images/uploads/generateur-jy-serai.html\n\nUn don, c'est une vie sauvée. #SauveUneVie",
       "id": "don-de-sang",
       "image": "/images/uploads/ds.png",
-      "annuel": true,
+      "annuel": false,
       "programme": ""
     }
   ]
