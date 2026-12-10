@@ -156,7 +156,10 @@ function draw(){
 function fit(){
   const [w,h] = dims();
   base = Math.max(2*R/w, 2*R/h);
-  zoom.value = 1; ox = 0; oy = 0;
+  zoom.value = 1; ox = 0;
+  // Photo en hauteur : on cadre le haut (le visage) au lieu du centre
+  const my = Math.max(0, h*base/2 - R);
+  oy = h > w ? my*0.8 : 0;
 }
 
 fileIn.addEventListener('change', () => {
