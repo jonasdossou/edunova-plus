@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "annuel": false,
+      "lieu": "Edunova+, Ladjifarani (portail vert en face de BAHAI'S), Parakou",
+      "titre": "Lancement de Tremplin+ : démarrage de l'accompagnement des artisans",
+      "date": "2026-12-19",
+      "heure": "9h",
+      "texte": "Ce samedi 19 décembre, à 9h, Edunova+ (Edunova Plus) lance Tremplin+ (Tremplin Plus) : six mois d'accompagnement gratuit pour les artisans, ouvriers qualifiés et travailleurs indépendants de Parakou.\n\nCouturières, menuisiers, mécaniciens, coiffeurs, maçons : ensemble, on apprend à calculer le vrai prix d'un travail, à gérer l'argent de l'atelier, à faire un devis, à demander un acompte et à soigner sa clientèle. Pas de cours magistral : on part de votre atelier et de vos vrais chiffres.\n\nTremplin+ n'est ni un don d'argent ni un crédit. C'est du temps, une méthode, des outils et une équipe à vos côtés.\n\nVous voulez rejoindre une prochaine cohorte, devenir mentor ou soutenir le programme ? Écrivez-nous sur WhatsApp au +229 01 41 58 76 41.\n\nVotre talent mérite un tremplin.",
+      "programme": "tremplin-plus",
+      "image": "/images/uploads/à-09h00.png"
+    },
+    {
       "periode": "",
       "heure": "Dès 8h",
       "mois": "",
